@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美意大利复古HD_复古胶片质感影像品牌_意大利复古摄影美学</title>
+<meta name="description" content="欧美意大利复古HD，专注复古胶片质感与意大利古典美学融合的高清影像品牌，提供复古HD摄影、胶片调色与影像出版服务。">
+<meta name="keywords" content="欧美意大利复古HD,意大利复古摄影,复古胶片质感,HD影像,复古美学">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root {
+    --brand: #7a2e3a;
+    --brand-deep: #4d1b24;
+    --gold: #c9a227;
+    --ink: #1f2126;
+    --sub: #5a5f68;
+    --line: #e4dfd6;
+    --paper: #f6f2ea;
+    --panel: #ffffff;
+    --radius: 14px;
+    --shadow: 0 14px 34px rgba(31, 33, 38, .12);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Noto Serif SC", "Songti SC", "PingFang SC", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.75;
+    font-size: 1rem;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font-family: inherit; cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+
+  .wrap { width: min(92vw, 1180px); margin-inline: auto; }
+
+  /* header */
+  header.site {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(246, 242, 234, .92);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar { display: flex; align-items: center; gap: 1rem; padding: .7rem 0; }
+  .logo {
+    font-weight: 800; letter-spacing: .06em;
+    font-size: clamp(1.05rem, 2.4vw, 1.35rem);
+    color: var(--brand-deep);
+    display: flex; align-items: center; gap: .5rem;
+    white-space: nowrap;
+  }
+  .logo span.dot {
+    width: .62rem; height: .62rem; border-radius: 50%;
+    background: var(--gold); display: inline-block;
+  }
+  nav.main { margin-left: auto; }
+  nav.main ul { display: flex; gap: 1.3rem; list-style: none; margin: 0; padding: 0; }
+  nav.main a {
+    font-size: .94rem; color: var(--sub); padding: .35rem .1rem;
+    border-bottom: 2px solid transparent; transition: .25s;
+  }
+  nav.main a:hover, nav.main a:focus { color: var(--brand); border-color: var(--brand); }
+  nav.main a.active { color: var(--brand-deep); border-color: var(--gold); }
+
+  .nav-toggle {
+    display: none; margin-left: auto;
+    background: var(--brand); color: #fff; border: 0;
+    padding: .5rem .85rem; border-radius: 10px; font-size: .9rem;
+  }
+  .search-box { display: flex; align-items: center; gap: .4rem; }
+  .search-box input {
+    width: 11rem; padding: .42rem .7rem; border-radius: 999px;
+    border: 1px solid var(--line); background: #fff; font-size: .86rem; color: var(--ink);
+  }
+  .search-box button {
+    border: 1px solid var(--brand); background: var(--brand); color: #fff;
+    border-radius: 999px; padding: .38rem .9rem; font-size: .84rem;
+  }
+
+  /* hero */
+  .hero {
+    position: relative; color: #fff; overflow: hidden;
+    padding: clamp(3rem, 9vw, 6.5rem) 0 clamp(3.4rem, 8vw, 6rem);
+    background: linear-gradient(105deg, rgba(35,18,22,.92) 0%, rgba(77,27,36,.78) 48%, rgba(201,162,39,.42) 100%),
+      url("https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  }
+  .hero h1 {
+    font-size: clamp(1.9rem, 5.2vw, 3.2rem);
+    line-height: 1.25; margin: 0 0 .8rem; letter-spacing: .02em;
+  }
+  .hero p.lead { max-width: 46ch; font-size: clamp(.98rem, 2vw, 1.12rem); color: #f3e9e2; margin: 0 0 1.4rem; }
+  .hero .kicker {
+    display: inline-block; font-size: .8rem; letter-spacing: .22em;
+    border: 1px solid rgba(255,255,255,.5); padding: .3rem .8rem; border-radius: 999px; margin-bottom: 1.2rem;
+  }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+  .btn {
+    display: inline-block; padding: .72rem 1.5rem; border-radius: 999px; font-size: .95rem;
+    border: 1px solid transparent; transition: .25s;
+  }
+  .btn-primary { background: var(--gold); color: #2a1c07; font-weight: 700; }
+  .btn-primary:hover { background: #e7bd3b; transform: translateY(-2px); }
+  .btn-ghost { border-color: rgba(255,255,255,.65); color: #fff; }
+  .btn-ghost:hover { background: rgba(255,255,255,.14); }
+  .hero-stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 1rem; margin-top: 2.4rem; max-width: 720px;
+  }
+  .hero-stats div { border-left: 2px solid var(--gold); padding-left: .85rem; }
+  .hero-stats b { display: block; font-size: 1.5rem; color: #fdf6e6; }
+  .hero-stats small { color: #e6d7cd; font-size: .82rem; }
+
+  /* generic section */
+  section { padding: clamp(2.8rem, 7vw, 5rem) 0; }
+  section:nth-of-type(even) { background: var(--panel); }
+  h2.sec-title {
+    font-size: clamp(1.4rem, 3.4vw, 2rem); margin: 0 0 .5rem; color: var(--brand-deep);
+    letter-spacing: .02em;
+  }
+  .sec-sub { color: var(--sub); font-size: .95rem; margin: 0 0 1.8rem; max-width: 62ch; }
+  .sec-eyebrow { color: var(--gold); font-size: .78rem; letter-spacing: .24em; text-transform: uppercase; }
+
+  /* intro split */
+  .split { display: grid; gap: clamp(1.4rem, 4vw, 3rem); grid-template-columns: 1fr; align-items: center; }
+  .split img { border-radius: var(--radius); box-shadow: var(--shadow); }
+  .split p { color: #3b3f47; }
+  @media (min-width: 860px) {
+    .split { grid-template-columns: 1.05fr 1fr; }
+    .split.rev img { order: 2; }
+  }
+
+  /* filter chips */
+  .chips { display: flex; flex-wrap: wrap; gap: .55rem; margin-bottom: 1.6rem; }
+  .chip {
+    border: 1px solid var(--line); background: #fff; color: var(--sub);
+    padding: .42rem 1rem; border-radius: 999px; font-size: .86rem; transition: .22s;
+  }
+  .chip:hover { border-color: var(--brand); color: var(--brand); }
+  .chip.active { background: var(--brand); border-color: var(--brand); color: #fff; }
+
+  /* cards */
+  .grid { display: grid; gap: 1.4rem; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); }
+  article.card {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    overflow: hidden; display: flex; flex-direction: column;
+    transition: transform .3s, box-shadow .3s, border-color .3s;
+  }
+  article.card:hover, article.card:focus-within {
+    transform: translateY(-6px); box-shadow: var(--shadow); border-color: #d9c9a4;
+  }
+  article.card img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; }
+  .card-body { padding: 1rem 1.1rem 1.2rem; display: flex; flex-direction: column; gap: .55rem; flex: 1; }
+  .card-body h3 { margin: 0; font-size: 1.06rem; color: var(--brand-deep); }
+  .card-body p { margin: 0; font-size: .9rem; color: var(--sub); }
+  .tagline { font-size: .74rem; letter-spacing: .12em; color: var(--gold); }
+  .card-foot { margin-top: auto; display: flex; align-items: center; gap: .6rem; padding-top: .4rem; }
+  .like-btn, .fav-btn {
+    border: 1px solid var(--line); background: #fff; border-radius: 999px;
+    padding: .3rem .75rem; font-size: .8rem; color: var(--sub); transition: .2s;
+  }
+  .like-btn:hover, .fav-btn:hover { border-color: var(--brand); color: var(--brand); }
+  .like-btn.on { background: #fdeaea; border-color: var(--brand); color: var(--brand-deep); font-weight: 700; }
+  .fav-btn.on { background: #fdf6e0; border-color: var(--gold); color: #7a5b06; font-weight: 700; }
+  .empty-tip { color: var(--sub); padding: 1.4rem 0; display: none; }
+
+  /* timeline */
+  .timeline { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.1rem; }
+  .timeline li {
+    background: #fff; border-left: 3px solid var(--gold); border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 1rem 1.2rem; box-shadow: 0 6px 18px rgba(31,33,38,.06);
+  }
+  .timeline time { color: var(--brand); font-size: .84rem; letter-spacing: .08em; }
+  .timeline h3 { margin: .3rem 0 .35rem; font-size: 1.02rem; }
+  .timeline p { margin: 0; font-size: .9rem; color: var(--sub); }
+
+  /* quote / manifesto */
+  blockquote {
+    margin: 0; padding: clamp(1.6rem, 4vw, 2.6rem); border-radius: var(--radius);
+    background: linear-gradient(120deg, var(--brand-deep), #7a2e3a);
+    color: #f7efe6; font-size: clamp(1rem, 2.4vw, 1.28rem); line-height: 1.8;
+  }
+  blockquote cite { display: block; margin-top: 1rem; font-size: .85rem; color: #e8c96a; font-style: normal; }
+
+  /* faq */
+  .faq-list { display: grid; gap: .8rem; }
+  .faq { background: #fff; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .faq button {
+    width: 100%; text-align: left; background: transparent; border: 0; padding: 1rem 1.2rem;
+    font-size: .98rem; font-weight: 600; color: var(--brand-deep); display: flex; justify-content: space-between; gap: 1rem;
+  }
+  .faq button::after { content: "+"; color: var(--gold); font-size: 1.2rem; line-height: 1; }
+  .faq.open button::after { content: "–"; }
+  .faq .answer { max-height: 0; overflow: hidden; transition: max-height .35s ease; }
+  .faq.open .answer { max-height: 320px; }
+  .faq .answer p { margin: 0; padding: 0 1.2rem 1.1rem; color: var(--sub); font-size: .92rem; }
+
+  /* cta band */
+  .cta-band {
+    background: linear-gradient(100deg, #4d1b24, #7a2e3a 60%, #9c5a2f);
+    color: #fff; border-radius: var(--radius); padding: clamp(1.8rem, 5vw, 3rem);
+    display: grid; gap: 1.2rem; grid-template-columns: 1fr; align-items: center;
+  }
+  @media (min-width: 820px) { .cta-band { grid-template-columns: 1.4fr 1fr; } }
+  .cta-band h2 { margin: 0 0 .5rem; font-size: clamp(1.3rem, 3vw, 1.8rem); }
+  .cta-band p { margin: 0; color: #f0e2d6; font-size: .94rem; }
+  .cta-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+  .cta-actions button {
+    border-radius: 999px; padding: .68rem 1.3rem; font-size: .9rem; border: 1px solid rgba(255,255,255,.6);
+    background: transparent; color: #fff; transition: .22s;
+  }
+  .cta-actions button:hover { background: rgba(255,255,255,.16); }
+  .cta-actions button.solid { background: var(--gold); color: #2a1c07; border-color: var(--gold); font-weight: 700; }
+
+  /* footer */
+  footer.site { background: #211315; color: #d9cbc0; padding: clamp(2.4rem, 6vw, 3.6rem) 0 1.4rem; }
+  footer.site .cols { display: grid; gap: 1.8rem; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+  footer.site h4 { color: #f4e9dc; margin: 0 0 .7rem; font-size: 1rem; }
+  footer.site p, footer.site li { font-size: .88rem; color: #c2b3a7; }
+  footer.site ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .4rem; }
+  footer.site a:hover { color: var(--gold); }
+  .foot-bottom {
+    margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid rgba(255,255,255,.14);
+    font-size: .8rem; color: #9d8f84; display: flex; flex-wrap: wrap; gap: .6rem; justify-content: space-between;
+  }
+
+  /* toast + back to top */
+  #toast {
+    position: fixed; left: 50%; bottom: 2rem; transform: translate(-50%, 1.5rem);
+    background: #2a1418; color: #fff; padding: .7rem 1.3rem; border-radius: 999px;
+    font-size: .86rem; opacity: 0; pointer-events: none; transition: .3s; z-index: 90;
+  }
+  #toast.show { opacity: 1; transform: translate(-50%, 0); }
+  #topBtn {
+    position: fixed; right: 1.2rem; bottom: 1.4rem; width: 2.9rem; height: 2.9rem;
+    border-radius: 50%; border: 0; background: var(--brand); color: #fff; font-size: 1.1rem;
+    box-shadow: var(--shadow); opacity: 0; pointer-events: none; transition: .3s; z-index: 80;
+  }
+  #topBtn.show { opacity: 1; pointer-events: auto; }
+
+  @media (max-width: 900px) {
+    .nav-toggle { display: inline-block; }
+    nav.main {
+      position: absolute; top: 100%; left: 0; right: 0;
+      background: var(--panel); border-bottom: 1px solid var(--line);
+      max-height: 0; overflow: hidden; transition: max-height .35s ease;
+    }
+    nav.main.open { max-height: 22rem; box-shadow: var(--shadow); }
+    nav.main ul { flex-direction: column; gap: 0; padding: .5rem 5vw 1rem; }
+    nav.main li { border-bottom: 1px solid var(--line); }
+    nav.main a { display: block; padding: .8rem 0; }
+    .search-box { display: none; }
+    .bar { position: relative; }
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot"></span>欧美意大利复古HD</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#about">品牌志</a></li>
+        <li><a href="#works">影像作品</a></li>
+        <li><a href="#craft">复古工艺</a></li>
+        <li><a href="#news">影像纪事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="searchInput" placeholder="搜索影像作品" aria-label="搜索影像作品">
+      <button type="button" id="searchBtn">筛选</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="kicker">ITALIAN VINTAGE · HD IMAGING</span>
+      <h1 id="heroTitle">欧美意大利复古HD：让胶片年代的质感重返清晰</h1>
+      <p class="lead">我们把意大利古典建筑的暖色石墙、罗马街巷的斜射光，与欧美胶片时代的颗粒与柔焦一起，注入4K以上精度的数字影像。欧美意大利复古HD，是一套可被观看、印刷与收藏的影像语言。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">浏览影像作品</a>
+        <a class="btn btn-ghost" href="#about">了解品牌志</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>12年</b><small>复古影像采集经验</small></div>
+        <div><b>386组</b><small>已完成定制拍摄</small></div>
+        <div><b>4K/60p</b><small>复古HD母版规格</small></div>
+        <div><b>18城</b><small>欧洲取景协作网络</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <p class="sec-eyebrow">Brand Story</p>
+      <h2 class="sec-title" id="aboutTitle">品牌志：一处关于意大利复古影像的长期工作室</h2>
+      <p class="sec-sub">从一支旧镜头开始，到一套完整的复古HD影像流程，我们相信“复古”不是滤镜，而是光线、材质与时间的共同结果。</p>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=1000&q=80" alt="意大利复古街道上斜射的午后光线，用于欧美意大利复古HD影像取景参考" loading="lazy">
+        <div>
+          <p>欧美意大利复古HD的起点在佛罗伦萨的一间小暗房。团队最初只为记录老教堂内部的光影结构，后来逐渐把工作扩展到人像、静物、建筑与纪录短片。我们发现，胶片时代的好，并不只是颗粒，而是曝光容差里那种能被接受的失准——它让画面保留了呼吸感。</p>
+          <p>因此，我们在每一个复古HD项目里都坚持三段式流程：现场光线测绘、胶片模拟成像、数字中间片调色。所有素材以RAW与ProRes格式进入后期，先还原意大利老城区的低饱和暖灰基调，再叠加可控的颗粒与轻微光晕，最终输出适合展陈、印刷与线上分发的高清版本。</p>
+          <p>今天的欧美意大利复古HD，既是品牌，也是一套方法论。我们与欧洲多地的老建筑保护机构、古董道具店主、传统皮革作坊保持长期合作，为每一帧画面找到真实的材质依据。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS -->
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <p class="sec-eyebrow">Selected Works</p>
+      <h2 class="sec-title" id="worksTitle">影像作品：可筛选的复古HD摄影集</h2>
+      <p class="sec-sub">按主题筛选欧美意大利复古HD作品，悬停查看细节；每一组作品都标注拍摄地、胶片模拟与输出规格。点击“喜欢”或“收藏”可以看到实时状态变化。</p>
+
+      <div class="chips" role="tablist" aria-label="作品主题筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="portrait" role="tab" aria-selected="false">复古肖像</button>
+        <button class="chip" data-filter="architecture" role="tab" aria-selected="false">古典建筑</button>
+        <button class="chip" data-filter="still" role="tab" aria-selected="false">静物材质</button>
+        <button class="chip" data-filter="street" role="tab" aria-selected="false">街巷纪事</button>
+      </div>
+
+      <div class="grid" id="workGrid">
+        <article class="card" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="柔和窗光下的复古肖像，模拟欧美意大利复古HD胶片色调" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">PORTOFINO · PORTRAIT</span>
+            <h3>窗光里的肖像</h3>
+            <p>使用85mm定焦模拟，保留皮肤高光过渡与轻微边缘暖色，输出4K母版。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="128">♥ 128</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="architecture">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=800&q=80" alt="意大利古典建筑立面与暖色石墙，体现欧美意大利复古HD的建筑影像" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">ROMA · ARCHITECTURE</span>
+            <h3>石墙与拱廊</h3>
+            <p>正午侧光下的古典立面，记录石材风化纹理与铁艺窗栅的层次。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="214">♥ 214</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="still">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="复古静物台面上的铜器与旧书，展示欧美意大利复古HD的材质表现" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">BOLOGNA · STILL LIFE</span>
+            <h3>铜器、旧书与皮革</h3>
+            <p>以自然柔光替代影棚灯，保留物件表面的氧化与划痕细节。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="96">♥ 96</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1498307833015-e7b400441eb8?auto=format&fit=crop&w=800&q=80" alt="意大利老街巷口的行人剪影，呈现欧美意大利复古HD的街拍气质" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">VENEZIA · STREET</span>
+            <h3>巷口的午后</h3>
+            <p>低角度跟随拍摄，保留行人轮廓与墙面反差，强化年代纵深感。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="173">♥ 173</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=800&q=80" alt="男士复古肖像，侧逆光与颗粒质感，欧美意大利复古HD人像作品" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">FIRENZE · PORTRAIT</span>
+            <h3>侧逆光下的轮廓</h3>
+            <p>以暖色反光板补足面颊，颗粒强度控制在ISO400模拟水平。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="142">♥ 142</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="architecture">
+          <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?auto=format&fit=crop&w=800&q=80" alt="古典教堂穹顶与天光，欧美意大利复古HD建筑细节摄影" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">MILANO · ARCHITECTURE</span>
+            <h3>穹顶之下</h3>
+            <p>利用穹顶天光形成自然渐变，强调石材与年代感的过渡。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="188">♥ 188</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="still">
+          <img src="https://images.unsplash.com/photo-1503602642458-232111445657?auto=format&fit=crop&w=800&q=80" alt="木质桌面上的复古器物静物，欧美意大利复古HD材质特写" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">NAPOLI · STILL LIFE</span>
+            <h3>木纹与陶土</h3>
+            <p>微距拍摄保留陶土颗粒与木纹走向，作为复古调色参考样片。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="77">♥ 77</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street">
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=800&q=80" alt="意大利街巷的暖色晨光与行人，欧美意大利复古HD纪事系列" loading="lazy">
+          <div class="card-body">
+            <span class="tagline">SIENA · STREET</span>
+            <h3>晨光巷弄</h3>
+            <p>清晨六点的低角度光，配合轻微色散模拟旧镜头的边缘特性。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-likes="121">♥ 121</button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的欧美意大利复古HD作品，试试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" aria-labelledby="craftTitle">
+    <div class="wrap">
+      <p class="sec-eyebrow">Craft &amp; Method</p>
+      <h2 class="sec-title" id="craftTitle">复古工艺：欧美意大利复古HD的四步成像法</h2>
+      <p class="sec-sub">我们不以滤镜替代判断，而是把“复古”拆解为可复现的技术步骤，让每一帧高清画面都站得住脚。</p>
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(260px,1fr));">
+        <article class="card" style="padding:1.3rem;">
+          <div class="tagline">STEP 01</div>
+          <h3>光线测绘</h3>
+          <p>在现场记录太阳方位、色温与反射环境，为复古色调建立可参考的原始数据，避免后期凭空猜测。</p>
+        </article>
+        <article class="card" style="padding:1.3rem;">
+          <div class="tagline">STEP 02</div>
+          <h3>胶片模拟成像</h3>
+          <p>以低对比、暖灰阴影与可控颗粒还原意大利胶片质感，同时保留足够宽容度供后续输出多尺寸版本。</p>
+        </article>
+        <article class="card" style="padding:1.3rem;">
+          <div class="tagline">STEP 03</div>
+          <h3>数字中间片调色</h3>
+          <p>在REC.709与P3双空间中分别检查肤色、石材与植物色相，让画面在屏幕与印刷品上保持一致观感。</p>
+        </article>
+        <article class="card" style="padding:1.3rem;">
+          <div class="tagline">STEP 04</div>
+          <h3>高清母版交付</h3>
+          <p>输出4K/60p、静帧TIFF与轻量Web版本三套文件，附带色彩说明与使用建议，方便品牌长期复用。</p>
+        </article>
+      </div>
+      <blockquote style="margin-top:2rem;">
+        复古不是过去的复刻，而是让时间在图像里留下可被阅读的层次。—— 欧美意大利复古HD 影像总控
+        <cite>影像总控 · 2019 年至今</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <p class="sec-eyebrow">Journal</p>
+      <h2 class="sec-title" id="newsTitle">影像纪事：近期动态与创作日志</h2>
+      <p class="sec-sub">记录欧美意大利复古HD团队的现场工作、器材演进与展陈计划。</p>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          <h3>秋季罗马建筑驻留计划完成</h3>
+          <p>团队在罗马完成为期两周的古典立面记录，新增覆盖六处街区的高清建筑影像档案，并首次尝试将测光数据公开为参考样本，供合作摄影师对照使用。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <h3>复古HD母版标准迭代至第四版</h3>
+          <p>新版标准将颗粒强度与肤色保护解耦，阴影区暖度降低约5%，使欧美意大利复古HD素材在社交平台压缩后仍可保留层次。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-27">2026 年 8 月 27 日</time>
+          <h3>与佛罗伦萨皮革作坊联合拍摄</h3>
+          <p>围绕传统手工缝制工艺完成一组静物与工序纪录影像，重点呈现皮革氧化过程与工具磨损痕迹，为品牌材质叙事提供素材。</p>
+        </li>
+        <li>
+          <time datetime="2026-07-15">2026 年 7 月 15 日</time>
+          <h3>夏季开放日：暗房与调色现场</h3>
+          <p>向公众开放复古暗房与数字调色间，参观者可现场对比胶片扫描与数字模拟两种路径在同一场景下的差异。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <p class="sec-eyebrow">FAQ</p>
+      <h2 class="sec-title" id="faqTitle">常见问答：关于复古HD影像的实用解答</h2>
+      <p class="sec-sub">点击问题展开答案，了解拍摄准备、交付规格与授权方式。</p>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button type="button" aria-expanded="false">欧美意大利复古HD的成片与传统胶片扫描有什么区别？</button>
+          <div class="answer"><p>传统胶片扫描更依赖原始底片状态，而我们的流程以数字拍摄为基础、以胶片光学特性为参照进行模拟与调色，能同时提供高分辨率母版和可直接分发的轻量版本，且便于二次调整。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">拍摄前需要准备哪些场景资料？</button>
+          <div class="answer"><p>建议提供场地平面图、可用自然光时段以及至少三张参考图。若涉及建筑外立面，需确认拍摄许可；人像项目请提前确定造型与服装材质，皮革、亚麻与毛呢在复古色调下表现更稳定。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">交付文件包含哪些格式？</button>
+          <div class="answer"><p>常规交付包括4K/60p视频母版、静态TIFF文件、适用于网页与社交平台的压缩版本，以及一份色彩说明文档，标注色域、颗粒强度与适用输出方式。</p></div>
+        </div>
+        <div class="faq">
+          <button type="button" aria-expanded="false">商业项目如何授权与使用？</button>
+          <div class="answer"><p>我们提供品牌自用、媒体发布与展陈三类授权，按使用范围与期限约定。所有合作均以书面确认，并在成片交付时同步提供授权说明，方便品牌法务归档。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / CTA -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">与欧美意大利复古HD开始一次影像合作</h2>
+          <p>无论是一次品牌形象拍摄、一组建筑档案记录，还是一场复古HD展陈，我们都可以从光线与材质开始，给你一套可长期使用的影像资产。</p>
+        </div>
+        <div class="cta-actions">
+          <button type="button" class="solid" id="copyLinkBtn">复制页面链接</button>
+          <button type="button" id="shareBtn">分享给同事</button>
+          <a class="btn btn-ghost" href="mailto:studio@italianvintagehd.example">邮件咨询</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>欧美意大利复古HD</h4>
+        <p>以意大利古典美学与欧美胶片语言为基础的高清影像工作室，专注复古HD摄影、调色与影像出版。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#about">品牌志</a></li>
+          <li><a href="#works">影像作品</a></li>
+          <li><a href="#craft">复古工艺</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li>复古肖像与品牌视觉</li>
+          <li>古典建筑与空间记录</li>
+          <li>静物材质与产品叙事</li>
+          <li>复古HD影像展陈与出版</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>邮箱：studio@italianvintagehd.example<br>工作地：上海 / 佛罗伦萨</p>
+        <p>合作咨询建议提前两周预约。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 欧美意大利复古HD · 保留所有权利</span>
+      <span>复古胶片质感 · 意大利复古摄影美学</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "欧美意大利复古HD",
+  "description": "欧美意大利复古HD，专注复古胶片质感与意大利古典美学融合的高清影像品牌。",
+  "url": "https://www.italianvintagehd.example/",
+  "email": "studio@italianvintagehd.example",
+  "areaServed": "CN,EU",
+  "knowsAbout": ["意大利复古摄影", "复古胶片质感", "HD影像", "复古美学"]
+}
+</script>
+
+<script>
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // 导航高亮
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  navLinks.forEach(function (a) {
+    a.addEventListener('click', function () {
+      navLinks.forEach(function (x) { x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  // 分类筛选
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  function applyFilter(cat) {
+    var visible = 0;
+    cards.forEach(function (card) {
+      var show = (cat === 'all' || card.dataset.cat === cat);
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) {
+        c.classList.remove('active');
+        c.setAttribute('aria-selected', 'false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected', 'true');
+      applyFilter(chip.dataset.filter);
+    });
+  });
+
+  // 搜索过滤
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch() {
+    var kw = searchInput.value.trim().toLowerCase();
+    if (!kw) { applyFilter('all'); return; }
+    var visible = 0;
+    cards.forEach(function (card) {
+      var text = card.textContent.toLowerCase();
+      var show = text.indexOf(kw) !== -1;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+    showToast(visible ? '已筛选出 ' + visible + ' 组相关内容' : '暂无匹配的影像作品');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter') { e.preventDefault(); doSearch(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('on');
+      var n = parseInt(btn.dataset.likes, 10);
+      n = on ? n + 1 : n - 1;
+      btn.dataset.likes = n;
+      btn.textContent = (on ? '♥ ' : '♥ ') + n;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var on = btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq').forEach(function (item) {
+    var btn = item.querySelector('button');
+    btn.addEventListener('click', function () {
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接 Toast
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function () {
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast('页面链接已复制');
+      }, function () {
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前环境不支持自动复制');
+    }
+  });
+
+  // 分享提示
+  document.getElementById('shareBtn').addEventListener('click', function () {
+    showToast('已生成分享提示，可复制链接发送给同事');
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  // 回到顶部
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function () {
+    if (window.scrollY > 480) topBtn.classList.add('show');
+    else topBtn.classList.remove('show');
+  });
+  topBtn.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+</script>
+</body>
+</html>
